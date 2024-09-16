@@ -2,6 +2,7 @@ import Footer from "@/app/components/Footer";
 import Header from "@/app/components/Header";
 import { admin, adminDB } from "@/lib/firebase_admin";
 import Link from "next/link";
+import SuccessMessage from "./components/SuccessMessage";
 
 const fetchCheckout = async (checkoutId) => {
   const list = await adminDB
@@ -86,6 +87,7 @@ export default async function Page({ searchParams }) {
   return (
     <main>
       <Header />
+      <SuccessMessage />
       <section className="min-h-screen flex flex-col gap-3 justify-center items-center">
         <div className="flex justify-center w-full">
           <img src="/svgs/Mobile payments-rafiki.svg" className="h-48" alt="" />
